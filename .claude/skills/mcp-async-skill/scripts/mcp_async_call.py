@@ -1088,7 +1088,6 @@ def main():
         auto_filename=args.auto_filename,
         poll_interval=args.poll_interval,
         max_polls=args.max_polls,
-        headers=headers,
         save_logs_to_dir=args.save_logs,
         save_logs_inline=args.save_logs_inline,
     )
